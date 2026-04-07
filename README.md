@@ -1,8 +1,8 @@
 # A Substack Newspaper Printer
-A small automation script that checks unread mail for substack links, uses substackprint.com to generate a newspaper, and sends it directly to a printer using CUPS.
+A small automation script that checks unread email for substack links, uses [substackprint.com](https://substackprint.com) to generate a newspaper from the links found, and sends it directly to a printer using CUPS.
 
 ### Features
-- Automatically downloads and prepares newspapers
+- Automatically downloads and generates newspapers
 - Sends the PDF directly to a printer
 - Supports black/color printing modes
 - Configurable through environment variables
@@ -90,4 +90,4 @@ Example cron job that runs every morning:
 0 8 * * * /path/to/substack-newspaper-printer/run.sh
 ```
 
-###### Made with <3 by modderjoch
+###### Made with <3 by [Modderjoch](https://www.modderjoch.nl)
